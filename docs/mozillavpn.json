@@ -1,11 +1,11 @@
 {
   "latest": {
-    "ANDROID": "2.40.0",
-    "IOS": "2.40.0",
-    "LINUX": "2.40.0",
-    "MACOS": "2.40.1",
-    "WINDOWS": "2.40.1",
-    "WINDOWS-ARM": "2.40.1"
+    "ANDROID": "2.41.0",
+    "IOS": "2.41.0",
+    "LINUX": "2.41.0",
+    "MACOS": "2.41.0",
+    "WINDOWS": "2.41.0",
+    "WINDOWS-ARM": "2.41.0"
   },
   "minimum": {
     "ANDROID": "2.0.0",
@@ -314,6 +314,11 @@
       "build": null,
       "date": "2026-10-26",
       "platforms": ["MACOS", "WINDOWS", "WINDOWS-ARM"]
+    },
+    "2.41.0": {
+      "build": null,
+      "date": "2026-12-03",
+      "platforms": ["MACOS", "WINDOWS", "WINDOWS-ARM", "LINUX", "IOS", "ANDROID"]
     }
   }
 }
